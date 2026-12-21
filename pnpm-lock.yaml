@@ -193,14 +193,14 @@ importers:
         specifier: 2.6.11
         version: 2.6.11
       '@types/node':
-        specifier: 26.6.11
-        version: 26.6.11
+        specifier: 26.6.12
+        version: 26.6.12
       mini-van-plate:
         specifier: 0.6.4
         version: 0.6.4
       node:
-        specifier: runtime:26.14.0
-        version: runtime:26.14.0
+        specifier: runtime:26.15.1
+        version: runtime:26.15.1
       npm-run-all2:
         specifier: 9.1.0
         version: 9.1.0
@@ -337,8 +337,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@types/node@26.6.11':
-    resolution: {integrity: sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==}
+  '@types/node@26.6.12':
+    resolution: {integrity: sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==}
 
   argsclopts@1.1.1:
     resolution: {integrity: sha512-6WxZv61e68WtkWfKkZSMJ85ErP5DKMr2O8J9cJ9AF/55fAJKq4PzPyVCmP26LGqtqyYhbLcZCAwlUiACYl0sZQ==}
@@ -386,7 +386,7 @@ packages:
   mini-van-plate@0.6.4:
     resolution: {integrity: sha512-lgyG8Ck0cGqYKl6rBxCbheDcomoytXJdqd6O6iLlCLjA0ZMYPGT2t6BOdI3OTtc3xixhwTFyQ3klCePrVXUtbg==}
 
-  node@runtime:26.14.0:
+  node@runtime:26.15.1:
     resolution:
       type: variations
       variants:
@@ -394,9 +394,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-8NQvATQyemyC6UgLqm1JM41enBR+So4UAeQm/P9LbwE=
+            integrity: sha256-7y03F482gtceMo/hva/NWWNMuqaGdd7Ltcm2Eo4CT/M=
             type: binary
-            url: https://nodejs.org/download/release/v26.14.0/node-v26.14.0-aix-ppc64.tar.gz
+            url: https://nodejs.org/download/release/v26.15.1/node-v26.15.1-aix-ppc64.tar.gz
           targets:
             - cpu: ppc64
               os: aix
@@ -404,9 +404,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-HGWqp9TxqG40SPCcU26kX24j4u9HI5Du4IDpqN65of4=
+            integrity: sha256-YXNrZRmtzDFCq6Wnz/4HY811D5a1iifqTJXxCdn+ZRU=
             type: binary
-            url: https://nodejs.org/download/release/v26.14.0/node-v26.14.0-darwin-arm64.tar.gz
+            url: https://nodejs.org/download/release/v26.15.1/node-v26.15.1-darwin-arm64.tar.gz
           targets:
             - cpu: arm64
               os: darwin
@@ -414,9 +414,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-vrg3AtorF87wOptxTs53bM3EzEJMIdZAPk9dEtmnTOg=
+            integrity: sha256-4Duu2evfdNmJh7/xM5hNNUZFis5Rf+ZmnG6ZX/DGGjI=
             type: binary
-            url: https://nodejs.org/download/release/v26.14.0/node-v26.14.0-darwin-x64.tar.gz
+            url: https://nodejs.org/download/release/v26.15.1/node-v26.15.1-darwin-x64.tar.gz
           targets:
             - cpu: x64
               os: darwin
@@ -424,9 +424,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-IGEhZyMnZjuLQdc6OnK9QS9OXTNqrVXL2zq+SvBnh8c=
+            integrity: sha256-RFy+IPjdEG2r1HDIG8sPd1hoTayB3Cto3/y4r23pJ7U=
             type: binary
-            url: https://nodejs.org/download/release/v26.14.0/node-v26.14.0-linux-arm64.tar.gz
+            url: https://nodejs.org/download/release/v26.15.1/node-v26.15.1-linux-arm64.tar.gz
           targets:
             - cpu: arm64
               os: linux
@@ -434,9 +434,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-2KC3GOH+2ZXX1mxcDkaK+b7IPL+gOtZYkkKNcLN2cek=
+            integrity: sha256-LmljgyEDTlkxOzpfi57rm57vlkGCXMUNVqUWrg4pcEY=
             type: binary
-            url: https://nodejs.org/download/release/v26.14.0/node-v26.14.0-linux-ppc64le.tar.gz
+            url: https://nodejs.org/download/release/v26.15.1/node-v26.15.1-linux-ppc64le.tar.gz
           targets:
             - cpu: ppc64le
               os: linux
@@ -444,9 +444,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-0VRJrq5qgF5TWZG856gz3Od7GacYovBJYm6kSrp5C3A=
+            integrity: sha256-bvfBCnX4yg2YNjnAiLaSqmohsZYNbcy6O4A0C4j8U7M=
             type: binary
-            url: https://nodejs.org/download/release/v26.14.0/node-v26.14.0-linux-s390x.tar.gz
+            url: https://nodejs.org/download/release/v26.15.1/node-v26.15.1-linux-s390x.tar.gz
           targets:
             - cpu: s390x
               os: linux
@@ -454,9 +454,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-qiNipwYNONaOQu7JK2BEEXpEexQ1BT0NenMlhFIPx18=
+            integrity: sha256-xz07ySrehxtdeh8yXet+pBFQOztwlLcYM/dWKlt78N0=
             type: binary
-            url: https://nodejs.org/download/release/v26.14.0/node-v26.14.0-linux-x64-musl.tar.gz
+            url: https://nodejs.org/download/release/v26.15.1/node-v26.15.1-linux-x64-musl.tar.gz
           targets:
             - cpu: x64
               os: linux
@@ -465,9 +465,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-p/qSBMPyGGneDj5mWK2PvRGa3pneNz1XkcO3Kn80NBw=
+            integrity: sha256-GGa05aARbgBs3/1AwymAQpdgYTQG3xj6XokA79CmYs0=
             type: binary
-            url: https://nodejs.org/download/release/v26.14.0/node-v26.14.0-linux-x64.tar.gz
+            url: https://nodejs.org/download/release/v26.15.1/node-v26.15.1-linux-x64.tar.gz
           targets:
             - cpu: x64
               os: linux
@@ -475,10 +475,10 @@ packages:
             archive: zip
             bin:
               node: node.exe
-            integrity: sha256-CsBksEH+ASyo+V7pfwIfHZU4uwG4kdBpomoYdNGhfCA=
-            prefix: node-v26.14.0-win-arm64
+            integrity: sha256-QTGcwe0J/y7HhfzCM0OGfQPpR5xevtNUan+lD7Igcpo=
+            prefix: node-v26.15.1-win-arm64
             type: binary
-            url: https://nodejs.org/download/release/v26.14.0/node-v26.14.0-win-arm64.zip
+            url: https://nodejs.org/download/release/v26.15.1/node-v26.15.1-win-arm64.zip
           targets:
             - cpu: arm64
               os: win32
@@ -486,14 +486,36 @@ packages:
             archive: zip
             bin:
               node: node.exe
-            integrity: sha256-OobiXN2/jWaSifkRMMWbprDUoPRyalodhfJupQgGkgw=
-            prefix: node-v26.14.0-win-x64
+            integrity: sha256-0lR/EdX5udInxzrjLOfEfqms/fH+d0ISaJCcXgw33h4=
+            prefix: node-v26.15.1-win-x64
             type: binary
-            url: https://nodejs.org/download/release/v26.14.0/node-v26.14.0-win-x64.zip
+            url: https://nodejs.org/download/release/v26.15.1/node-v26.15.1-win-x64.zip
           targets:
             - cpu: x64
               os: win32
-    version: 26.14.0
+        - resolution:
+            archive: tarball
+            bin:
+              node: bin/node
+            integrity: sha256-J9QPfVuT7+3Xr1b8AO4eRkb/CjP2WT1ifBw7Hqa/0o8=
+            type: binary
+            url: https://unofficial-builds.nodejs.org/download/release/v26.15.1/node-v26.15.1-linux-arm64-musl.tar.gz
+          targets:
+            - cpu: arm64
+              os: linux
+              libc: musl
+        - resolution:
+            archive: tarball
+            bin:
+              node: bin/node
+            integrity: sha256-7+5PBk3KdEWxAod5SICGWBR3R9uUCo+gt4bGTFQ+N6Q=
+            type: binary
+            url: https://unofficial-builds.nodejs.org/download/release/v26.15.1/node-v26.15.1-linux-x64-musl.tar.gz
+          targets:
+            - cpu: x64
+              os: linux
+              libc: musl
+    version: 26.15.1
     hasBin: true
 
   npm-normalize-package-bin@6.0.0:
@@ -640,7 +662,7 @@ snapshots:
   '@tsrs/win32-x64@7.1.0-rc.5':
     optional: true
 
-  '@types/node@26.6.11':
+  '@types/node@26.6.12':
     dependencies:
       undici-types: 8.9.0
 
@@ -672,7 +694,7 @@ snapshots:
 
   mini-van-plate@0.6.4: {}
 
-  node@runtime:26.14.0: {}
+  node@runtime:26.15.1: {}
 
   npm-normalize-package-bin@6.0.0: {}
 
